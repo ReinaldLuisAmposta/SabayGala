@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/nav_map">
+
+    <fragment
+        android:id="@+id/nav_home"
+        android:name="com.example.sabaygala.fragments.HomeFragment"
+        android:label="Home"
+        tools:layout="@layout/fragment_home" />
+
+    <fragment
+        android:id="@+id/nav_matching"
+        android:name="com.example.sabaygala.fragments.MatchingFragment"
+        android:label="Matching"
+        tools:layout="@layout/fragment_matching" />
+
+    <fragment
+        android:id="@+id/nav_map"
+        android:name="com.example.sabaygala.fragments.MapFragment"
+        android:label="Map"
+        tools:layout="@layout/fragment_map">
+        <argument
+            android:name="trailId"
+            android:defaultValue="@null"
+            app:argType="string"
+            app:nullable="true" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/nav_dashboard"
+        android:name="com.example.sabaygala.fragments.DashboardFragment"
+        android:label="Dashboard"
+        tools:layout="@layout/fragment_dashboard" />
+
+    <fragment
+        android:id="@+id/nav_safety"
+        android:name="com.example.sabaygala.fragments.SafetyDashboardFragment"
+        android:label="Safety"
+        tools:layout="@layout/fragment_safety_dashboard" />
+
+    <fragment
+        android:id="@+id/nav_post_detail"
+        android:name="com.example.sabaygala.fragments.PostDetailFragment"
+        android:label="Post Detail">
+        <argument
+            android:name="postId"
+            app:argType="string" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/nav_search"
+        android:name="com.example.sabaygala.fragments.SearchFragment"
+        android:label="Search" />
+
+    <fragment
+        android:id="@+id/nav_matches"
+        android:name="com.example.sabaygala.fragments.MatchesFragment"
+        android:label="Matches" />
+
+    <fragment
+        android:id="@+id/nav_settings"
+        android:name="com.example.sabaygala.fragments.SettingsFragment"
+        android:label="Settings" />
+
+    <fragment
+        android:id="@+id/nav_profile"
+        android:name="com.example.sabaygala.fragments.ProfileFragment"
+        android:label="Profile">
+        <argument
+            android:name="userId"
+            app:argType="string" />
+        <argument
+            android:name="userName"
+            app:argType="string" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/nav_edit_profile"
+        android:name="com.example.sabaygala.fragments.EditProfileFragment"
+        android:label="Edit Profile"
+        tools:layout="@layout/fragment_edit_profile" />
+
+    <fragment
+        android:id="@+id/nav_user_timeline"
+        android:name="com.example.sabaygala.fragments.UserTimelineFragment"
+        android:label="User Profile Timeline"
+        tools:layout="@layout/fragment_user_timeline">
+        <argument
+            android:name="userId"
+            app:argType="string" />
+        <argument
+            android:name="userName"
+            app:argType="string" />
+    </fragment>
+
+</navigation>

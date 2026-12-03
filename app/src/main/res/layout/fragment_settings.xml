@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/soft_off_white"
+    android:orientation="vertical">
+
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/settings_toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:background="@color/forest_green"
+        android:theme="@style/ThemeOverlay.AppCompat.Dark.ActionBar"
+        app:title="@string/settings_title"
+        app:navigationIcon="@drawable/ic_arrow_back" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/label_account_management"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="@color/forest_green"
+            android:layout_marginBottom="16dp"/>
+
+        <Button
+            android:id="@+id/btn_edit_profile_settings"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="@string/btn_edit_profile_info"
+            android:backgroundTint="@color/forest_green"
+            android:textColor="@android:color/white"
+            android:layout_marginBottom="12dp"
+            app:cornerRadius="12dp" />
+
+        <Button
+            android:id="@+id/btn_logout_settings"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="@string/logout"
+            android:backgroundTint="@color/like_red"
+            android:textColor="@android:color/white"
+            app:cornerRadius="12dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="32dp"
+            android:gravity="center"
+            android:text="@string/app_version_format"
+            android:textColor="@color/gray"
+            android:textSize="12sp" />
+
+    </LinearLayout>
+</LinearLayout>
